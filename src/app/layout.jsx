@@ -7,8 +7,8 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="es" className="h-full bg-amber-50">
-      <body className={`antialiased h-full bg-amber-50`}>{children}</body>
+    <html lang="es" className=" bg-amber-50">
+      <body className={`antialiased bg-amber-50`}>{children}</body>
     </html>
   );
 }
